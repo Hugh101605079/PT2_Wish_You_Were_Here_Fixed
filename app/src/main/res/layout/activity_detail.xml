@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Detail screen: shows full info for a selected location -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_primary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Location image -->
+        <ImageView
+            android:id="@+id/detailImage"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/detail_image_description"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Location name -->
+        <TextView
+            android:id="@+id/detailName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/AppTitle"
+            android:layout_marginBottom="4dp" />
+
+        <!-- City / State / Country -->
+        <TextView
+            android:id="@+id/detailArea"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/LocationTitle"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Last visited date -->
+        <TextView
+            android:id="@+id/detailDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Rating label -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/rating_label"
+            style="@style/SectionLabel"
+            android:layout_marginBottom="4dp" />
+
+        <!-- RatingBar — non-TextView widget, set to correct value on creation -->
+        <RatingBar
+            android:id="@+id/detailRating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:numStars="5"
+            android:stepSize="0.5"
+            android:isIndicator="true"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/divider"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Category Spinner -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/category_label"
+            style="@style/SectionLabel"
+            android:layout_marginBottom="4dp" />
+
+        <Spinner
+            android:id="@+id/detailCategorySpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:spinnerMode="dropdown" />
+
+        <!-- Would Visit Again CheckBox -->
+        <CheckBox
+            android:id="@+id/detailWouldVisitAgain"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/would_visit_again_label"
+            android:textSize="16sp"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Best Season RadioGroup -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/best_season_label"
+            style="@style/SectionLabel"
+            android:layout_marginBottom="4dp" />
+
+        <RadioGroup
+            android:id="@+id/detailSeasonGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <RadioButton
+                android:id="@+id/radioSummer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/season_summer"
+                android:layout_marginEnd="8dp" />
+
+            <RadioButton
+                android:id="@+id/radioAutumn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/season_autumn"
+                android:layout_marginEnd="8dp" />
+
+            <RadioButton
+                android:id="@+id/radioWinter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/season_winter"
+                android:layout_marginEnd="8dp" />
+
+            <RadioButton
+                android:id="@+id/radioSpring"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/season_spring" />
+        </RadioGroup>
+
+    </LinearLayout>
+</ScrollView>

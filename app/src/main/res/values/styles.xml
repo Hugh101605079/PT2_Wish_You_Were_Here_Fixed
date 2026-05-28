@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        Style 1: AppTitle
+        Used for the main screen heading and the detail screen location name.
+        Applied in both activity_main.xml and activity_detail.xml.
+    -->
+    <style name="AppTitle">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!--
+        Style 2: LocationTitle
+        Used for the location name under each image on the main screen,
+        and for the area/subtitle text on the detail screen.
+        Applied in both activity_main.xml and activity_detail.xml.
+    -->
+    <style name="LocationTitle">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:maxLines">2</item>
+    </style>
+
+    <!--
+        Style 3: SectionLabel
+        Used for section headers on the detail screen (Rating, Category, Best Season).
+        Applied in multiple places within activity_detail.xml.
+    -->
+    <style name="SectionLabel">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+
+    <!--
+        Style 4: LocationCard
+        Used for the card container around each location in the main grid.
+        Applied to all four location cards in activity_main.xml.
+    -->
+    <style name="LocationCard">
+        <item name="android:background">@color/card_background</item>
+        <item name="android:elevation">2dp</item>
+    </style>
+
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App-level strings -->
+    <string name="app_name">Wish You Were Here</string>
+    <string name="app_title">Wish You Were Here</string>
+
+    <!-- Location 1: St Kilda Beach -->
+    <string name="location1_name">St Kilda Beach</string>
+    <string name="location1_area">St Kilda, Melbourne, Australia</string>
+    <string name="location1_date">15 March 2026</string>
+
+    <!-- Location 2: Royal Botanic Gardens -->
+    <string name="location2_name">Royal Botanic Gardens</string>
+    <string name="location2_area">South Yarra, Melbourne, Australia</string>
+    <string name="location2_date">02 February 2026</string>
+
+    <!-- Location 3: Hosier Lane -->
+    <string name="location3_name">Hosier Lane</string>
+    <string name="location3_area">CBD, Melbourne, Australia</string>
+    <string name="location3_date">20 January 2026</string>
+
+    <!-- Location 4: Great Ocean Road -->
+    <string name="location4_name">Great Ocean Road</string>
+    <string name="location4_area">Torquay to Allansford, Victoria, Australia</string>
+    <string name="location4_date">28 December 2025</string>
+
+    <!-- Category strings -->
+    <string name="category_beach">Beach</string>
+    <string name="category_park">Park</string>
+    <string name="category_urban">Urban</string>
+    <string name="category_nature">Nature</string>
+
+    <!-- Season strings -->
+    <string name="season_summer">Summer</string>
+    <string name="season_autumn">Autumn</string>
+    <string name="season_winter">Winter</string>
+    <string name="season_spring">Spring</string>
+
+    <!-- Labels for the detail screen -->
+    <string name="rating_label">Rating</string>
+    <string name="category_label">Category</string>
+    <string name="would_visit_again_label">Would visit again</string>
+    <string name="best_season_label">Best season to visit</string>
+    <string name="last_visited_label">Last visited: %1$s</string>
+    <string name="detail_image_description">Location photo</string>
+
+    <!-- Spinner category array -->
+    <string-array name="location_categories">
+        <item>Beach</item>
+        <item>Park</item>
+        <item>Urban</item>
+        <item>Nature</item>
+        <item>Historical</item>
+        <item>Food &amp; Drink</item>
+    </string-array>
+</resources>

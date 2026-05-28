@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Main screen: 2x2 grid of location cards using TableLayout -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_primary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- App title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/app_title"
+            style="@style/AppTitle"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 2x2 grid of location cards -->
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="0,1"
+            android:shrinkColumns="0,1">
+
+            <!-- Row 1: Locations 1 and 2 -->
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp">
+
+                <!-- Location 1 Card -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    style="@style/LocationCard">
+
+                    <ImageView
+                        android:id="@+id/imageLocation1"
+                        android:layout_width="match_parent"
+                        android:layout_height="140dp"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="@string/location1_name" />
+
+                    <TextView
+                        android:id="@+id/titleLocation1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        style="@style/LocationTitle"
+                        android:layout_marginTop="6dp" />
+
+                    <RatingBar
+                        android:id="@+id/ratingLocation1"
+                        style="?android:attr/ratingBarStyleSmall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:numStars="5"
+                        android:stepSize="0.5"
+                        android:layout_marginTop="4dp"
+                        android:isIndicator="true" />
+                </LinearLayout>
+
+                <!-- Location 2 Card -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    style="@style/LocationCard">
+
+                    <ImageView
+                        android:id="@+id/imageLocation2"
+                        android:layout_width="match_parent"
+                        android:layout_height="140dp"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="@string/location2_name" />
+
+                    <TextView
+                        android:id="@+id/titleLocation2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        style="@style/LocationTitle"
+                        android:layout_marginTop="6dp" />
+
+                    <RatingBar
+                        android:id="@+id/ratingLocation2"
+                        style="?android:attr/ratingBarStyleSmall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:numStars="5"
+                        android:stepSize="0.5"
+                        android:layout_marginTop="4dp"
+                        android:isIndicator="true" />
+                </LinearLayout>
+            </TableRow>
+
+            <!-- Row 2: Locations 3 and 4 -->
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- Location 3 Card -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    style="@style/LocationCard">
+
+                    <ImageView
+                        android:id="@+id/imageLocation3"
+                        android:layout_width="match_parent"
+                        android:layout_height="140dp"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="@string/location3_name" />
+
+                    <TextView
+                        android:id="@+id/titleLocation3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        style="@style/LocationTitle"
+                        android:layout_marginTop="6dp" />
+
+                    <RatingBar
+                        android:id="@+id/ratingLocation3"
+                        style="?android:attr/ratingBarStyleSmall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:numStars="5"
+                        android:stepSize="0.5"
+                        android:layout_marginTop="4dp"
+                        android:isIndicator="true" />
+                </LinearLayout>
+
+                <!-- Location 4 Card -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    style="@style/LocationCard">
+
+                    <ImageView
+                        android:id="@+id/imageLocation4"
+                        android:layout_width="match_parent"
+                        android:layout_height="140dp"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="@string/location4_name" />
+
+                    <TextView
+                        android:id="@+id/titleLocation4"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        style="@style/LocationTitle"
+                        android:layout_marginTop="6dp" />
+
+                    <RatingBar
+                        android:id="@+id/ratingLocation4"
+                        style="?android:attr/ratingBarStyleSmall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:numStars="5"
+                        android:stepSize="0.5"
+                        android:layout_marginTop="4dp"
+                        android:isIndicator="true" />
+                </LinearLayout>
+            </TableRow>
+        </TableLayout>
+    </LinearLayout>
+</ScrollView>
